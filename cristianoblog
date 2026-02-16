@@ -1,0 +1,3382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Esencial -->
+    <title>Selah Blog - Un espacio para reflexionar | Blog Cristiano</title>
+    <meta name="description" content="Selah Blog - Un espacio cristiano para pausar, reflexionar y compartir la Palabra de Dios. Devocionales, enseñanzas bíblicas y comunidad de fe.">
+    <meta name="keywords" content="blog cristiano, devocional, fe, esperanza, biblia, cristianismo, selah, reflexiones cristianas, estudio bíblico">
+    <meta name="author" content="Selah Blog">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    
+    <!-- Open Graph / Redes Sociales -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://selahblog.com">
+    <meta property="og:title" content="Selah Blog - Un espacio para reflexionar">
+    <meta property="og:description" content="Blog cristiano para pausar y meditar en la Palabra de Dios. Únete a nuestra comunidad de fe.">
+    <meta property="og:image" content="https://i.imgur.com/selah-og-image.jpg">
+    <meta property="og:site_name" content="Selah Blog">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://selahblog.com">
+    <meta property="twitter:title" content="Selah Blog - Un espacio para reflexionar">
+    <meta property="twitter:description" content="Blog cristiano para pausar y meditar en la Palabra de Dios">
+    <meta property="twitter:image" content="https://i.imgur.com/selah-og-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://i.imgur.com/selah-favicon.png">
+    <link rel="apple-touch-icon" href="https://i.imgur.com/selah-apple-icon.png">
+    
+    <!-- Preconnect para rendimiento -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Google Analytics (reemplaza G-XXXXXXXXXX con tu código) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --primary-light: #3b82f6;
+            --secondary: #f59e0b;
+            --accent: #10b981;
+            --danger: #ef4444;
+            --warning: #f97316;
+            --dark: #0f172a;
+            --gray: #64748b;
+            --light: #f8fafc;
+            --white: #ffffff;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #3730a3 100%);
+            min-height: 100vh;
+            color: var(--dark);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Skip to content para accesibilidad */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--primary);
+            color: white;
+            padding: 8px;
+            text-decoration: none;
+            z-index: 100;
+        }
+
+        .skip-link:focus {
+            top: 0;
+        }
+
+        .app-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .main-header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 0 0 30px 30px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow-lg);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .brand:hover {
+            transform: scale(1.02);
+        }
+
+        .brand-logo {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--secondary);
+            box-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
+            transition: var(--transition);
+        }
+
+        .brand-text h1 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 2rem;
+            color: var(--primary);
+            letter-spacing: 2px;
+            font-weight: 700;
+        }
+
+        .brand-text p {
+            font-size: 0.85rem;
+            color: var(--gray);
+            font-style: italic;
+        }
+
+        /* Navegación */
+        .main-nav {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .nav-btn {
+            background: transparent;
+            border: 2px solid transparent;
+            padding: 10px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 500;
+            color: var(--gray);
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+            text-decoration: none;
+        }
+
+        .nav-btn:hover, .nav-btn:focus {
+            background: var(--light);
+            color: var(--primary);
+            outline: none;
+        }
+
+        .nav-btn.active {
+            background: var(--primary);
+            color: white;
+            box-shadow: 0 4px 15px rgba(30, 58, 138, 0.3);
+        }
+
+        .nav-btn.badge {
+            position: relative;
+        }
+
+        .nav-badge {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            background: var(--danger);
+            color: white;
+            font-size: 0.7rem;
+            padding: 2px 6px;
+            border-radius: 10px;
+            font-weight: 700;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .user-widget {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .user-avatar-small {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+
+        .user-avatar-small:hover, .user-avatar-small:focus {
+            transform: scale(1.1);
+            border-color: var(--secondary);
+            outline: none;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 500px;
+            border-radius: 30px;
+            overflow: hidden;
+            margin-bottom: 40px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 10s ease;
+        }
+
+        .hero:hover .hero-image {
+            transform: scale(1.05);
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(15, 23, 42, 0.9) 0%, transparent 60%);
+            display: flex;
+            align-items: flex-end;
+            padding: 40px;
+        }
+
+        .hero-content h2 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 3.5rem;
+            color: white;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            line-height: 1.2;
+        }
+
+        .hero-content p {
+            color: rgba(255,255,255,0.9);
+            font-size: 1.2rem;
+            max-width: 600px;
+        }
+
+        .hero-edit-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(255,255,255,0.95);
+            border: none;
+            padding: 12px 24px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            display: none;
+            align-items: center;
+            gap: 8px;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+            color: var(--dark);
+        }
+
+        .hero-edit-btn:hover, .hero-edit-btn:focus {
+            background: white;
+            transform: translateY(-2px);
+            outline: none;
+        }
+
+        .hero.admin-mode .hero-edit-btn {
+            display: flex;
+        }
+
+        #hero-input {
+            display: none;
+        }
+
+        /* Secciones */
+        .content-section {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .content-section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Cards */
+        .card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .card-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.8rem;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Botones */
+        .btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.95rem;
+            text-decoration: none;
+            font-family: inherit;
+        }
+
+        .btn:hover, .btn:focus {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(30, 58, 138, 0.2);
+            outline: none;
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .btn-secondary {
+            background: var(--secondary);
+            color: var(--dark);
+        }
+
+        .btn-success {
+            background: var(--accent);
+        }
+
+        .btn-danger {
+            background: var(--danger);
+        }
+
+        .btn-warning {
+            background: var(--warning);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+
+        .btn-outline:hover, .btn-outline:focus {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-sm {
+            padding: 8px 16px;
+            font-size: 0.85rem;
+        }
+
+        .btn-lg {
+            padding: 16px 32px;
+            font-size: 1.1rem;
+        }
+
+        /* Formularios */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--dark);
+        }
+
+        .form-input, .form-select {
+            width: 100%;
+            padding: 14px 20px;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            font-size: 1rem;
+            transition: var(--transition);
+            font-family: inherit;
+            background: white;
+        }
+
+        .form-input:hover, .form-select:hover {
+            border-color: #cbd5e1;
+        }
+
+        .form-input:focus, .form-select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.1);
+        }
+
+        textarea.form-input {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        /* Tabs */
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 25px;
+            border-bottom: 2px solid #e2e8f0;
+            overflow-x: auto;
+            padding-bottom: 2px;
+        }
+
+        .tab {
+            padding: 12px 24px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--gray);
+            white-space: nowrap;
+            position: relative;
+            transition: var(--transition);
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .tab::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--primary);
+            transition: width 0.3s;
+        }
+
+        .tab:hover, .tab:focus {
+            color: var(--primary);
+            outline: none;
+        }
+
+        .tab.active {
+            color: var(--primary);
+        }
+
+        .tab.active::after {
+            width: 100%;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.4s ease;
+        }
+
+        /* Posts */
+        .post {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .post:hover {
+            box-shadow: var(--shadow-lg);
+        }
+
+        .post-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .post-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.9rem;
+            color: var(--primary);
+            line-height: 1.3;
+        }
+
+        .post-meta {
+            display: flex;
+            gap: 20px;
+            color: var(--gray);
+            font-size: 0.9rem;
+            flex-wrap: wrap;
+        }
+
+        .post-meta span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .author-badge {
+            background: linear-gradient(135deg, var(--secondary), #fbbf24);
+            color: var(--dark);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+        }
+
+        .post-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #334155;
+            margin-bottom: 25px;
+        }
+
+        .post-media {
+            margin: 25px 0;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .post-media img, .post-media video, .post-media iframe, .post-media audio {
+            width: 100%;
+            border-radius: 15px;
+            display: block;
+        }
+
+        .post-actions {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            padding-top: 20px;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        /* Reacciones */
+        .reactions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .reaction-btn {
+            background: #f1f5f9;
+            border: 2px solid transparent;
+            padding: 10px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 500;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .reaction-btn:hover:not(:disabled), .reaction-btn:focus:not(:disabled) {
+            background: #e2e8f0;
+            transform: scale(1.05);
+            outline: none;
+        }
+
+        .reaction-btn.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary-light);
+        }
+
+        .reaction-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        /* Compartir */
+        .share-bar {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            padding: 20px;
+            background: #f8fafc;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+
+        .share-btn {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            border: none;
+            cursor: pointer;
+            color: white;
+            font-size: 1.2rem;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .share-btn:hover, .share-btn:focus {
+            transform: translateY(-3px) scale(1.1);
+            outline: none;
+        }
+
+        .share-wa { background: #25d366; }
+        .share-fb { background: #1877f2; }
+        .share-ig { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+        .share-tw { background: #1da1f2; }
+        .share-copy { background: #64748b; }
+
+        /* Comentarios */
+        .comments-section {
+            background: #f8fafc;
+            border-radius: 15px;
+            padding: 25px;
+            margin-top: 25px;
+        }
+
+        .comment {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            position: relative;
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .comment-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .comment-author {
+            font-weight: 600;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .comment-badges {
+            display: flex;
+            gap: 5px;
+        }
+
+        .comment-badge {
+            font-size: 1.2em;
+        }
+
+        .comment-date {
+            font-size: 0.85rem;
+            color: var(--gray);
+        }
+
+        .comment-text {
+            color: #475569;
+            line-height: 1.6;
+        }
+
+        .comment-actions {
+            margin-top: 10px;
+            display: flex;
+            gap: 10px;
+        }
+
+        /* Modales */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            padding: 20px;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .modal {
+            background: white;
+            border-radius: 30px;
+            width: 100%;
+            max-width: 700px;
+            max-height: 90vh;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transform: scale(0.9) translateY(20px);
+            transition: transform 0.3s;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        .modal-overlay.active .modal {
+            transform: scale(1) translateY(0);
+        }
+
+        .modal-large {
+            max-width: 900px;
+        }
+
+        .modal-header {
+            padding: 25px 30px;
+            border-bottom: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+        }
+
+        .modal-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .modal-close {
+            background: rgba(255,255,255,0.2);
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            color: white;
+            font-size: 1.2rem;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-close:hover, .modal-close:focus {
+            background: rgba(255,255,255,0.3);
+            transform: rotate(90deg);
+            outline: none;
+        }
+
+        .modal-body {
+            padding: 30px;
+            overflow-y: auto;
+            flex: 1;
+        }
+
+        .modal-footer {
+            padding: 20px 30px;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            background: #f8fafc;
+        }
+
+        /* Admin Dashboard */
+        .admin-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            padding: 25px;
+            border-radius: 20px;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            opacity: 0.9;
+            font-size: 0.9rem;
+        }
+
+        .admin-menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .admin-menu-item {
+            background: #f8fafc;
+            border: 2px solid #e2e8f0;
+            padding: 25px;
+            border-radius: 20px;
+            cursor: pointer;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .admin-menu-item:hover, .admin-menu-item:focus {
+            border-color: var(--primary);
+            background: white;
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+            outline: none;
+        }
+
+        .admin-menu-item i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .admin-menu-item h3 {
+            color: var(--dark);
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+        }
+
+        .admin-menu-item p {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        /* Listas de Usuarios */
+        .user-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .user-card {
+            background: #f8fafc;
+            border-radius: 15px;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+
+        .user-card:hover {
+            background: white;
+            border-color: var(--primary-light);
+            box-shadow: var(--shadow);
+        }
+
+        .user-card.banned {
+            border-color: var(--danger);
+            background: #fef2f2;
+        }
+
+        .user-card.warning {
+            border-color: var(--warning);
+            background: #fff7ed;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .user-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .user-details h4 {
+            color: var(--dark);
+            margin-bottom: 3px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .user-details p {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        .user-badges {
+            display: flex;
+            gap: 5px;
+            margin-top: 5px;
+        }
+
+        .user-actions {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        /* Reportes */
+        .report-card {
+            background: #fff7ed;
+            border-left: 4px solid var(--warning);
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 15px;
+        }
+
+        .report-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .report-type {
+            background: var(--danger);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .report-content {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+            font-style: italic;
+            color: var(--gray);
+        }
+
+        /* Insignias */
+        .badge-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 20px;
+        }
+
+        .badge-item {
+            background: white;
+            border: 2px solid #e2e8f0;
+            border-radius: 20px;
+            padding: 25px;
+            text-align: center;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .badge-item:hover, .badge-item:focus {
+            border-color: var(--secondary);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+            outline: none;
+        }
+
+        .badge-item.selected {
+            border-color: var(--primary);
+            background: #eff6ff;
+        }
+
+        .badge-icon {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .badge-name {
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 5px;
+        }
+
+        .badge-desc {
+            font-size: 0.85rem;
+            color: var(--gray);
+        }
+
+        /* Chat */
+        .chat-container {
+            display: flex;
+            flex-direction: column;
+            height: 500px;
+            background: #f8fafc;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .chat-messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .chat-message {
+            max-width: 80%;
+            padding: 15px 20px;
+            border-radius: 20px;
+            position: relative;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .chat-message.own {
+            align-self: flex-end;
+            background: var(--primary);
+            color: white;
+            border-bottom-right-radius: 5px;
+        }
+
+        .chat-message.other {
+            align-self: flex-start;
+            background: white;
+            color: var(--dark);
+            border-bottom-left-radius: 5px;
+            box-shadow: var(--shadow);
+        }
+
+        .chat-message .meta {
+            font-size: 0.75rem;
+            opacity: 0.7;
+            margin-bottom: 5px;
+        }
+
+        .chat-input-area {
+            padding: 20px;
+            background: white;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            gap: 10px;
+        }
+
+        .chat-input {
+            flex: 1;
+            padding: 12px 20px;
+            border: 2px solid #e2e8f0;
+            border-radius: 50px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .chat-input:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        /* Búsqueda */
+        .search-bar {
+            position: relative;
+            margin-bottom: 25px;
+        }
+
+        .search-bar input {
+            width: 100%;
+            padding: 16px 24px 16px 50px;
+            border: 2px solid #e2e8f0;
+            border-radius: 50px;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .search-bar i {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--gray);
+        }
+
+        .search-bar input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.1);
+        }
+
+        /* Toggle Switch */
+        .toggle-switch {
+            position: relative;
+            display: inline-block;
+            width: 60px;
+            height: 34px;
+        }
+
+        .toggle-switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .toggle-slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #ccc;
+            transition: .4s;
+            border-radius: 34px;
+        }
+
+        .toggle-slider:before {
+            position: absolute;
+            content: "";
+            height: 26px;
+            width: 26px;
+            left: 4px;
+            bottom: 4px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+        }
+
+        input:checked + .toggle-slider {
+            background-color: var(--primary);
+        }
+
+        input:checked + .toggle-slider:before {
+            transform: translateX(26px);
+        }
+
+        /* Tags */
+        .tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .tag-danger { background: #fef2f2; color: var(--danger); }
+        .tag-warning { background: #fff7ed; color: var(--warning); }
+        .tag-success { background: #f0fdf4; color: var(--accent); }
+        .tag-info { background: #eff6ff; color: var(--primary); }
+
+        .divider {
+            height: 1px;
+            background: #e2e8f0;
+            margin: 25px 0;
+        }
+
+        /* Empty State */
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: var(--gray);
+        }
+
+        .empty-state i {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            opacity: 0.3;
+        }
+
+        /* Toast */
+        .toast-container {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 2000;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-width: 400px;
+        }
+
+        .toast {
+            background: var(--dark);
+            color: white;
+            padding: 16px 24px;
+            border-radius: 15px;
+            box-shadow: var(--shadow-lg);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            animation: slideInRight 0.4s ease;
+        }
+
+        .toast.success { background: var(--accent); }
+        .toast.error { background: var(--danger); }
+        .toast.warning { background: var(--warning); }
+
+        @keyframes slideInRight {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        /* Footer */
+        .main-footer {
+            background: rgba(255,255,255,0.95);
+            border-radius: 30px 30px 0 0;
+            padding: 40px;
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .social-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.3rem;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .social-btn:hover, .social-btn:focus {
+            transform: translateY(-5px) scale(1.1);
+            outline: none;
+        }
+
+        .social-btn.instagram {
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 25px 0;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--gray);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover, .footer-links a:focus {
+            color: var(--primary);
+            outline: none;
+        }
+
+        .copyright {
+            border-top: 1px solid #e2e8f0;
+            padding-top: 25px;
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        /* Media Inputs */
+        .media-tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .media-tab {
+            padding: 10px 20px;
+            border: 2px solid #e2e8f0;
+            background: white;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: inherit;
+            font-size: 0.9rem;
+        }
+
+        .media-tab:hover, .media-tab:focus {
+            border-color: var(--primary);
+            outline: none;
+        }
+
+        .media-tab.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .media-input {
+            display: none;
+            margin-bottom: 20px;
+            padding: 20px;
+            background: #f8fafc;
+            border-radius: 15px;
+        }
+
+        .media-input.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .media-preview {
+            margin-top: 15px;
+            display: none;
+        }
+
+        .media-preview.active {
+            display: block;
+        }
+
+        .media-preview img, .media-preview video, .media-preview audio {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .main-nav {
+                justify-content: center;
+                width: 100%;
+            }
+
+            .nav-btn span {
+                display: none;
+            }
+
+            .hero {
+                height: 400px;
+            }
+
+            .hero-content h2 {
+                font-size: 2rem;
+            }
+
+            .card {
+                padding: 20px;
+            }
+
+            .modal {
+                max-width: 100%;
+                max-height: 100vh;
+                border-radius: 0;
+            }
+
+            .admin-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .user-card {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .user-actions {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .toast-container {
+                left: 20px;
+                right: 20px;
+                bottom: 20px;
+            }
+
+            .toast {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .brand-text h1 {
+                font-size: 1.5rem;
+            }
+
+            .hero-content h2 {
+                font-size: 1.5rem;
+            }
+
+            .admin-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stat-number {
+                font-size: 2rem;
+            }
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+
+        /* Selection */
+        ::selection {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Focus visible para accesibilidad */
+        :focus-visible {
+            outline: 3px solid var(--primary);
+            outline-offset: 2px;
+        }
+
+        /* Loading state */
+        .loading {
+            opacity: 0.6;
+            pointer-events: none;
+        }
+
+        .spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+    
+    <div class="app-container">
+        <!-- Header -->
+        <header class="main-header">
+            <div class="header-content">
+                <a href="#" class="brand" onclick="showSection('home'); return false;">
+                    <img src="https://i.imgur.com/placeholder-logo.png" alt="Selah Blog Logo" class="brand-logo" id="header-logo">
+                    <div class="brand-text">
+                        <h1>SELAH</h1>
+                        <p>Un momento para pausar y reflexionar</p>
+                    </div>
+                </a>
+
+                <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+                    <button class="nav-btn active" onclick="showSection('home')" id="nav-home" aria-current="page">
+                        <i class="fas fa-home" aria-hidden="true"></i> <span>Inicio</span>
+                    </button>
+                    <button class="nav-btn" onclick="showSection('about')" id="nav-about">
+                        <i class="fas fa-info-circle" aria-hidden="true"></i> <span>¿Qué es Selah?</span>
+                    </button>
+                    <button class="nav-btn" onclick="showSection('search')" id="nav-search">
+                        <i class="fas fa-search" aria-hidden="true"></i> <span>Buscar</span>
+                    </button>
+                    <button class="nav-btn" onclick="openModal('notifications')" id="nav-notifications" style="display: none;" aria-label="Notificaciones">
+                        <i class="fas fa-bell" aria-hidden="true"></i> <span>Notificaciones</span>
+                    </button>
+                    <button class="nav-btn badge" onclick="openAdminPanel()" id="nav-admin" style="display: none;" aria-label="Panel de administración">
+                        <i class="fas fa-shield-alt" aria-hidden="true"></i> <span>Admin</span>
+                        <span class="nav-badge" id="admin-badge" style="display: none;" aria-label="Reportes pendientes">0</span>
+                    </button>
+                    <button class="nav-btn" onclick="openModal('auth')" id="nav-auth" aria-label="Iniciar sesión">
+                        <i class="fas fa-user" aria-hidden="true"></i> <span>Entrar</span>
+                    </button>
+                    <button class="nav-btn" onclick="logout()" id="nav-logout" style="display: none;" aria-label="Cerrar sesión">
+                        <i class="fas fa-sign-out-alt" aria-hidden="true"></i> <span>Salir</span>
+                    </button>
+                </nav>
+
+                <div class="user-widget" id="user-widget" style="display: none;">
+                    <div class="user-avatar-small" id="user-avatar" onclick="openModal('profile')" role="button" tabindex="0" aria-label="Ver perfil"></div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <div class="hero" id="hero-section">
+            <img src="https://images.unsplash.com/photo-1504052434569-70ad5836ab65?w=1200&q=80" alt="Imagen de portada - Naturaleza y reflexión" class="hero-image" id="hero-image" loading="eager">
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <h2>Bienvenido a Selah</h2>
+                    <p>Pauseremos y meditaremos en Su Palabra. Un espacio seguro para compartir fe y esperanza.</p>
+                </div>
+            </div>
+            <button class="hero-edit-btn" onclick="document.getElementById('hero-input').click()" aria-label="Cambiar imagen de portada">
+                <i class="fas fa-camera" aria-hidden="true"></i> Cambiar Portada
+            </button>
+            <input type="file" id="hero-input" accept="image/*" onchange="handleHeroChange(event)" aria-hidden="true">
+        </div>
+
+        <main id="main-content">
+            <!-- Sección Home -->
+            <section class="content-section active" id="section-home" aria-label="Publicaciones recientes">
+                <div id="posts-container" role="feed" aria-busy="false"></div>
+            </section>
+
+            <!-- Sección About -->
+            <section class="content-section" id="section-about" aria-label="Acerca de Selah">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title"><i class="fas fa-cross" aria-hidden="true"></i> ¿Qué es Selah?</h2>
+                    </div>
+                    
+                    <div style="font-size: 1.1rem; line-height: 1.9; color: #475569;">
+                        <p style="margin-bottom: 20px;"><strong style="color: var(--primary); font-size: 1.3rem;">Selah</strong> es un término hebreo que aparece 74 veces en los Salmos. Aunque su significado exacto es misterioso, los eruditos creen que es una indicación musical que significa <em style="color: var(--secondary); font-weight: 600;">"pausa y reflexiona"</em> o <em style="color: var(--secondary); font-weight: 600;">"alto aquí y medita"</em>.</p>
+                        
+                        <div style="background: linear-gradient(135deg, var(--primary), var(--primary-light)); color: white; padding: 40px; border-radius: 20px; margin: 30px 0; text-align: center;">
+                            <i class="fas fa-quote-left" style="font-size: 2rem; opacity: 0.5; margin-bottom: 15px;" aria-hidden="true"></i>
+                            <p style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.5rem; font-style: italic; margin-bottom: 15px;">"Habitaré en la casa de Jehová por largos días."</p>
+                            <p style="opacity: 0.9;">— Salmo 23:6</p>
+                        </div>
+
+                        <h3 style="color: var(--primary); margin: 30px 0 15px; font-family: 'Playfair Display', Georgia, serif;"><i class="fas fa-bullseye" style="color: var(--secondary);" aria-hidden="true"></i> Nuestro Objetivo</h3>
+                        <ul style="margin-left: 25px; margin-bottom: 25px;">
+                            <li style="margin-bottom: 10px;"><strong>Pausar</strong> en medio del ajetreo diario</li>
+                            <li style="margin-bottom: 10px;"><strong>Reflexionar</strong> sobre la Palabra de Dios</li>
+                            <li style="margin-bottom: 10px;"><strong>Compartir</strong> testimonios de fe</li>
+                            <li style="margin-bottom: 10px;"><strong>Comunidad</strong> cristiana de apoyo mutuo</li>
+                        </ul>
+
+                        <div style="background: #f0fdf4; border-left: 4px solid var(--accent); padding: 20px; border-radius: 0 15px 15px 0;">
+                            <p style="margin: 0; color: #166534;"><i class="fas fa-heart" style="color: var(--accent);" aria-hidden="true"></i> <strong>Nuestra Visión:</strong> Ser un faro de luz en el mundo digital, donde cada publicación invite a hacer una pausa (Selah) y conectar con lo eterno.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección Búsqueda -->
+            <section class="content-section" id="section-search" aria-label="Buscar publicaciones">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title"><i class="fas fa-search" aria-hidden="true"></i> Buscar Entradas</h2>
+                    </div>
+                    
+                    <div class="search-bar">
+                        <i class="fas fa-search" aria-hidden="true"></i>
+                        <input type="search" id="search-input" placeholder="Buscar por título, contenido o autor..." onkeyup="performSearch()" aria-label="Buscar publicaciones">
+                    </div>
+
+                    <div style="display: flex; gap: 15px; margin-bottom: 25px; flex-wrap: wrap;">
+                        <select class="form-select" id="search-filter-date" onchange="performSearch()" aria-label="Filtrar por fecha">
+                            <option value="all">Todas las fechas</option>
+                            <option value="today">Hoy</option>
+                            <option value="week">Esta semana</option>
+                            <option value="month">Este mes</option>
+                            <option value="year">Este año</option>
+                        </select>
+                        <select class="form-select" id="search-filter-author" onchange="performSearch()" aria-label="Filtrar por autor">
+                            <option value="all">Todos los autores</option>
+                        </select>
+                        <select class="form-select" id="search-filter-type" onchange="performSearch()" aria-label="Filtrar por tipo de contenido">
+                            <option value="all">Todo tipo</option>
+                            <option value="text">Solo texto</option>
+                            <option value="image">Con imágenes</option>
+                            <option value="video">Con videos</option>
+                            <option value="audio">Con audio</option>
+                        </select>
+                    </div>
+
+                    <div id="search-results" role="region" aria-live="polite" aria-label="Resultados de búsqueda"></div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="main-footer" role="contentinfo">
+            <div class="footer-content">
+                <h3 style="font-family: 'Playfair Display', Georgia, serif; color: var(--primary); margin-bottom: 20px;"><i class="fas fa-heart" style="color: var(--danger);" aria-hidden="true"></i> Síguenos</h3>
+                <p style="color: var(--gray); margin-bottom: 20px;">Únete a nuestra comunidad cristiana</p>
+                
+                <div class="social-links">
+                    <a href="https://instagram.com/selahblog1" target="_blank" rel="noopener noreferrer" class="social-btn instagram" aria-label="Síguenos en Instagram">
+                        <i class="fab fa-instagram" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <div style="margin: 25px 0; padding: 20px; background: #f8fafc; border-radius: 15px;">
+                    <p style="color: var(--gray); margin: 0;"><i class="fas fa-envelope" aria-hidden="true"></i> <strong>Contacto:</strong> selahcristianoblog@gmail.com</p>
+                </div>
+
+                <nav class="footer-links" aria-label="Enlaces del pie de página">
+                    <a href="#" onclick="openModal('terms'); return false;">Términos y Condiciones</a>
+                    <a href="#" onclick="openModal('privacy'); return false;">Política de Privacidad</a>
+                    <a href="#" onclick="openModal('contact'); return false;">Contacto</a>
+                </nav>
+
+                <div class="copyright">
+                    <p style="margin-bottom: 10px;">&copy; 2026 Selah Blog. Todos los derechos reservados.</p>
+                    <p><i class="fas fa-cross" style="color: var(--primary);" aria-hidden="true"></i> Diseñado con fe para la gloria de Dios</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- MODALES -->
+
+    <!-- Modal de Autenticación -->
+    <div class="modal-overlay" id="modal-auth" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title" id="auth-title"><i class="fas fa-user-circle" aria-hidden="true"></i> Acceder a Selah</h3>
+                <button class="modal-close" onclick="closeModal('auth')" aria-label="Cerrar">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="tabs" role="tablist">
+                    <button class="tab active" onclick="switchAuthTab('login')" role="tab" aria-selected="true" id="tab-login-btn">Iniciar Sesión</button>
+                    <button class="tab" onclick="switchAuthTab('register')" role="tab" aria-selected="false" id="tab-register-btn">Crear Cuenta</button>
+                </div>
+
+                <div class="tab-content active" id="tab-login" role="tabpanel" aria-labelledby="tab-login-btn">
+                    <form onsubmit="handleLogin(event)">
+                        <div class="form-group">
+                            <label class="form-label" for="login-email">Correo electrónico</label>
+                            <input type="email" class="form-input" id="login-email" required placeholder="tu@email.com" autocomplete="email">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="login-password">Contraseña</label>
+                            <input type="password" class="form-input" id="login-password" required placeholder="••••••••" autocomplete="current-password">
+                        </div>
+                        <button type="submit" class="btn btn-lg" style="width: 100%;">
+                            <i class="fas fa-sign-in-alt" aria-hidden="true"></i> Entrar
+                        </button>
+                    </form>
+                </div>
+
+                <div class="tab-content" id="tab-register" role="tabpanel" aria-labelledby="tab-register-btn" hidden>
+                    <form onsubmit="handleRegister(event)">
+                        <div class="form-group">
+                            <label class="form-label" for="reg-name">Nombre completo</label>
+                            <input type="text" class="form-input" id="reg-name" required placeholder="Tu nombre" autocomplete="name">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="reg-email">Correo electrónico</label>
+                            <input type="email" class="form-input" id="reg-email" required placeholder="tu@email.com" autocomplete="email">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="reg-password">Contraseña</label>
+                            <input type="password" class="form-input" id="reg-password" required minlength="6" placeholder="Mínimo 6 caracteres" autocomplete="new-password">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="reg-confirm">Confirmar contraseña</label>
+                            <input type="password" class="form-input" id="reg-confirm" required placeholder="Repite tu contraseña" autocomplete="new-password">
+                        </div>
+                        <button type="submit" class="btn btn-lg btn-success" style="width: 100%;">
+                            <i class="fas fa-user-plus" aria-hidden="true"></i> Crear Cuenta
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Panel de Administración -->
+    <div class="modal-overlay" id="modal-admin" role="dialog" aria-modal="true" aria-labelledby="admin-title">
+        <div class="modal modal-large">
+            <div class="modal-header">
+                <h3 class="modal-title" id="admin-title"><i class="fas fa-shield-alt" aria-hidden="true"></i> Panel de Administración</h3>
+                <button class="modal-close" onclick="closeModal('admin')" aria-label="Cerrar">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="admin-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" id="stat-users">0</div>
+                        <div class="stat-label">Usuarios</div>
+                    </div>
+                    <div class="stat-card" style="background: linear-gradient(135deg, var(--accent), #34d399);">
+                        <div class="stat-number" id="stat-posts">0</div>
+                        <div class="stat-label">Publicaciones</div>
+                    </div>
+                    <div class="stat-card" style="background: linear-gradient(135deg, var(--warning), #fbbf24);">
+                        <div class="stat-number" id="stat-reports">0</div>
+                        <div class="stat-label">Reportes</div>
+                    </div>
+                    <div class="stat-card" style="background: linear-gradient(135deg, var(--danger), #f87171);">
+                        <div class="stat-number" id="stat-banned">0</div>
+                        <div class="stat-label">Baneados</div>
+                    </div>
+                </div>
+
+                <nav class="admin-menu" aria-label="Menú de administración">
+                    <div class="admin-menu-item" onclick="openModal('admin-users')" role="button" tabindex="0" onkeypress="if(event.key==='Enter') openModal('admin-users')">
+                        <i class="fas fa-users-cog" aria-hidden="true"></i>
+                        <h3>Gestionar Usuarios</h3>
+                        <p>Ver, advertir o banear usuarios</p>
+                    </div>
+                    <div class="admin-menu-item" onclick="openModal('admin-banned')" role="button" tabindex="0" onkeypress="if(event.key==='Enter') openModal('admin-banned')">
+                        <i class="fas fa-user-lock" aria-hidden="true"></i>
+                        <h3>Baneados/Eliminados</h3>
+                        <p>Ver y restaurar cuentas</p>
+                    </div>
+                    <div class="admin-menu-item" onclick="openModal('admin-reports')" role="button" tabindex="0" onkeypress="if(event.key==='Enter') openModal('admin-reports')">
+                        <i class="fas fa-exclamation-circle" aria-hidden="true"></i>
+                        <h3>Bandeja de Reportes</h3>
+                        <p>Revisar reportes de la comunidad</p>
+                    </div>
+                    <div class="admin-menu-item" onclick="openModal('admin-badges')" role="button" tabindex="0" onkeypress="if(event.key==='Enter') openModal('admin-badges')">
+                        <i class="fas fa-medal" aria-hidden="true"></i>
+                        <h3>Sistema de Insignias</h3>
+                        <p>Crear y asignar insignias</p>
+                    </div>
+                    <div class="admin-menu-item" onclick="openModal('admin-mods')" role="button" tabindex="0" onkeypress="if(event.key==='Enter') openModal('admin-mods')">
+                        <i class="fas fa-user-shield" aria-hidden="true"></i>
+                        <h3>Moderadores</h3>
+                        <p>Gestionar equipo mod</p>
+                    </div>
+                    <div class="admin-menu-item" onclick="openModal('admin-chat')" role="button" tabindex="0" onkeypress="if(event.key==='Enter') openModal('admin-chat')">
+                        <i class="fas fa-comments" aria-hidden="true"></i>
+                        <h3>Chat del Equipo</h3>
+                        <p>Comunicación admin-mods</p>
+                    </div>
+                </nav>
+
+                <div class="divider"></div>
+
+                <h3 style="margin-bottom: 20px; color: var(--primary);"><i class="fas fa-plus-circle" aria-hidden="true"></i> Crear Nueva Publicación</h3>
+                <form onsubmit="createPost(event)">
+                    <div class="form-group">
+                        <label class="form-label" for="post-title">Título</label>
+                        <input type="text" class="form-input" id="post-title" placeholder="Título de la entrada..." required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="post-content">Contenido</label>
+                        <textarea class="form-input" id="post-content" placeholder="Escribe el contenido aquí..." required></textarea>
+                    </div>
+
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: block; margin-bottom: 10px; font-weight: 600;">Agregar multimedia:</label>
+                        <div class="media-tabs">
+                            <button type="button" class="media-tab active" onclick="selectMedia('none')"><i class="fas fa-font" aria-hidden="true"></i> Texto</button>
+                            <button type="button" class="media-tab" onclick="selectMedia('image')"><i class="fas fa-image" aria-hidden="true"></i> Imagen</button>
+                            <button type="button" class="media-tab" onclick="selectMedia('video')"><i class="fas fa-video" aria-hidden="true"></i> Video</button>
+                            <button type="button" class="media-tab" onclick="selectMedia('audio')"><i class="fas fa-music" aria-hidden="true"></i> Audio</button>
+                            <button type="button" class="media-tab" onclick="selectMedia('link')"><i class="fas fa-link" aria-hidden="true"></i> Enlace</button>
+                        </div>
+                    </div>
+
+                    <div class="media-input active" id="media-none">
+                        <p style="color: var(--gray); text-align: center; padding: 20px;">Publicación de solo texto</p>
+                    </div>
+
+                    <div class="media-input" id="media-image">
+                        <label class="form-label">Subir imagen</label>
+                        <input type="file" class="form-input" id="post-image" accept="image/*" onchange="previewMedia('image')">
+                        <div class="media-preview" id="preview-image"></div>
+                    </div>
+
+                    <div class="media-input" id="media-video">
+                        <label class="form-label">Video de YouTube o archivo</label>
+                        <input type="url" class="form-input" id="video-url" placeholder="https://youtube.com/watch?v=..." onchange="previewMedia('videoUrl')">
+                        <p style="text-align: center; margin: 10px 0; color: var(--gray);">— o —</p>
+                        <input type="file" class="form-input" id="post-video" accept="video/*" onchange="previewMedia('videoFile')">
+                        <div class="media-preview" id="preview-video"></div>
+                    </div>
+
+                    <div class="media-input" id="media-audio">
+                        <label class="form-label">Subir audio</label>
+                        <input type="file" class="form-input" id="post-audio" accept="audio/*" onchange="previewMedia('audio')">
+                        <div class="media-preview" id="preview-audio"></div>
+                    </div>
+
+                    <div class="media-input" id="media-link">
+                        <label class="form-label">URL externa</label>
+                        <input type="url" class="form-input" id="post-link" placeholder="https://ejemplo.com" onchange="previewMedia('link')">
+                        <div class="media-preview" id="preview-link"></div>
+                    </div>
+
+                    <button type="submit" class="btn btn-lg" style="width: 100%;">
+                        <i class="fas fa-paper-plane" aria-hidden="true"></i> Publicar
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Gestión de Usuarios -->
+    <div class="modal-overlay" id="modal-admin-users" role="dialog" aria-modal="true" aria-labelledby="users-title">
+        <div class="modal modal-large">
+            <div class="modal-header">
+                <h3 class="modal-title" id="users-title"><i class="fas fa-users-cog" aria-hidden="true"></i> Gestión de Usuarios</h3>
+                <button class="modal-close" onclick="closeModal('admin-users')" aria-label="Cerrar">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="search-bar">
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                    <input type="search" id="user-search" placeholder="Buscar usuario por nombre o email..." onkeyup="renderUserManagement()" aria-label="Buscar usuarios">
+                </div>
+                <div id="users-management-list" class="user-list" role="list" aria-label="Lista de usuarios"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Usuarios Baneados -->
+    <div class="modal-overlay" id="modal-admin-banned" role="dialog" aria-modal="true" aria-labelledby="banned-title">
+        <div class="modal modal-large">
+            <div class="modal-header" style="background: linear-gradient(135deg, var(--danger), #f87171);">
+                <h3 class="modal-title" id="banned-title"><i class="fas fa-user-lock" aria-hidden="true"></i> Usuarios Baneados</h3>
+                <button class="modal-close" onclick="closeModal('admin-banned')" aria-label="Cerrar">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div id="banned-users-list" class="user-list" role="list" aria-label="Lista de usuarios baneados"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Reportes -->
+    <div class="modal-overlay" id="modal-admin-reports" role="dialog" aria-modal="true" aria-labelledby="reports-title">
+        <div class="modal modal-large">
+            <div class="modal-header" style="background: linear-gradient(135deg, var(--warning), #fbbf24);">
+                <h3 class="modal-title" id="reports-title"><i class="fas fa-exclamation-circle" aria-hidden="true"></i> Bandeja de Reportes</h3>
+                <button class="modal-close" onclick="closeModal('admin-reports')" aria-label="Cerrar">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div id="reports-list" role="list" aria-label="Lista de reportes"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Insignias -->
+    <div class="modal-overlay" id="modal-admin-badges" role="dialog" aria-modal="true" aria-labelledby="badges-title">
+        <div class="modal modal-large">
+            <div class="modal-header" style="background: linear-gradient(135deg, var(--secondary), #fbbf24);">
+                <h3 class="modal-title" id="badges-title"><i class="fas fa-medal" aria-hidden="true"></i> Sistema de Insignias</h3>
+                <button class="modal-close" onclick="closeModal('admin-badges')" aria-label="Cerrar">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="card" style="margin-bottom: 25px;">
+                    <h4 style="margin-bottom: 15px;">Crear Nueva Insignia</h4>
+                    <div style="display: grid; grid-template-columns: auto 1fr 1fr; gap: 15px; align-items: end;">
+                        <input type="text" class="form-input" id="badge-emoji" placeholder="🏆" style="width: 80px; text-align: center; font-size: 1.5rem;" aria-label="Emoji de la insignia">
+                        <input type="text" class="form-input" id="badge-name" placeholder="Nombre de la insignia" aria-label="Nombre de la insignia">
+                        <input type="text" class="form-input" id="badge-desc" placeholder="Descripción/objetivo" aria-label="Descripción de la insignia">
+                    </div>
+                    <button class="btn btn-secondary" onclick="createBadge()" style="margin-top: 15px;">
+                        <i class="fas fa-plus" aria-hidden="true"></i> Crear Insignia
+                    </button>
+                </div>
+
+                <h4 style="margin-bottom: 15px;">Insignias Existentes</h4>
+                <div id="badges-grid" class="badge-grid" role="list" aria-label="Lista de insignias"></div>
+
+                <div class="divider"></div>
+
+                <h4 style="margin-bottom: 15px;">Asignar Insignia</h4>
+                <div style="display: grid; grid-template-columns: 1fr 1fr auto; gap: 15px; align-items: end;">
+                    <select class="form-select" id="assign-badge-select" aria-label="Seleccionar insignia">
+                        <option value="">Seleccionar insignia...</option>
+                    </select>
+                    <select class="form-select" id="assign-user-select" aria-label="Seleccionar usuario">
+                        <option value="">Seleccionar usuario...</option>
+                    </select>
+                    <button class="btn btn-success" onclick="assignBadge()">
+                        <i class="fas fa-award" aria-hidden="true"></i> Asignar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Moderadores -->
+    <div class="modal-overlay" id="modal-admin-mods" role="dialog" aria-modal="true" aria-labelledby="mods-title">
+        <div class="modal modal-large">
+            <div class="modal-header" style="background: linear-gradient(135deg, var(--accent), #34d399);">
+                <h3 class="modal-title" id="mods-title"><i class="fas fa-user-shield" aria-hidden="true"></i> Gestión de Moderadores</h3>
+                <button class="modal-close" onclick="closeModal('admin-mods')" aria-label="Cerrar">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="search-bar">
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                    <input type="search" id="mod-search" placeholder="Buscar usuario para hacer moderador..." onkeyup="renderModManagement()" aria-label="Buscar candidatos a moderador">
+                </div>
+                <div id="mod-candidates-list" class="user-list" style="margin-bottom: 30px;" role="list" aria-label="Candidatos a moderador"></div>
+                
+                <h4 style="margin-bottom: 15px;">Moderadores Actuales</h4>
+                <div id="current-mods-list" class="user-list" role="list" aria-label="Moderadores actuales"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chat del Equipo -->
+    <div class="modal-overlay" id="modal-admin-chat" role="dialog" aria-modal="true" aria-labelledby="chat-title">
+        <div class="modal">
+            <div class="modal-header" style="background: linear-gradient(135deg, #8b5cf6, #a78bfa);">
+                <h3 class="modal-title" id="chat-title"><i class="fas fa-comments" aria-hidden="true"></i> Chat del Equipo</h3>
+                <button class="modal-close" onclick="closeModal('admin-chat')" aria-label="Cerrar">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body" style="padding: 0;">
+                <div class="chat-container">
+                    <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-label="Mensajes del chat"></div>
+                    <div class="chat-input-area">
+                        <input type="text" class="chat-input" id="chat-input" placeholder="Escribe un mensaje..." onkeypress="if(event.key==='Enter') sendChatMessage()" aria-label="Mensaje">
+                        <button class="btn" onclick="sendChatMessage()" aria-label="Enviar mensaje">
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Reportar -->
+    <div class="modal-overlay" id="modal-report" role="dialog" aria-modal="true" aria-labelledby="report-title">
+        <div class="modal">
+            <div class="modal-header" style="background: linear-gradient(135deg, var(--warning), #fbbf24);">
+                <h3 class="modal-title" id="report-title"><i class="fas fa-flag" aria-hidden="true"></i> Reportar Contenido</h3>
+                <button class="modal-close" onclick="closeModal('report')" aria-label="Cerrar">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p style="margin-bottom: 20px; color: var(--gray);">¿Por qué deseas reportar esto? Tu reporte será revisado por nuestro equipo.</p>
+                
+                <div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px;" role="radiogroup" aria-label="Razón del reporte">
+                    <label class="user-card" style="cursor: pointer; padding: 15px; margin: 0;">
+                        <input type="radio" name="report-reason" value="spam" style="margin-right: 10px;" aria-label="Spam o publicidad"> Spam o publicidad
+                    </label>
+                    <label class="user-card" style="cursor: pointer; padding: 15px; margin: 0;">
+                        <input type="radio" name="report-reason" value="abuse" style="margin-right: 10px;" aria-label="Abuso o acoso"> Abuso o acoso
+                    </label>
+                    <label class="user-card" style="cursor: pointer; padding: 15px; margin: 0;">
+                        <input type="radio" name="report-reason" value="inappropriate" style="margin-right: 10px;" aria-label="Contenido inapropiado"> Contenido inapropiado
+                    </label>
+                    <label class="user-card" style="cursor: pointer; padding: 15px; margin: 0;">
+                        <input type="radio" name="report-reason" value="other" style="margin-right: 10px;" aria-label="Otro motivo"> Otro motivo
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="report-details">Detalles adicionales (opcional)</label>
+                    <textarea class="form-input" id="report-details" rows="3" placeholder="Describe el problema..."></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-outline" onclick="closeModal('report')">Cancelar</button>
+                <button class="btn btn-warning" onclick="submitReport()">
+                    <i class="fas fa-paper-plane" aria-hidden="true"></i> Enviar Reporte
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Advertencia/Baneo -->
+    <div class="modal-overlay" id="modal-warning" role="dialog" aria-modal="true" aria-labelledby="warning-title">
+        <div class="modal">
+            <div class="modal-header" id="warning-header" style="background: linear-gradient(135deg, var(--warning), #fbbf24);">
+                <h3 class="modal-title" id="warning-title"><i class="fas fa-exclamation-triangle" aria-hidden="true"></i> Enviar Advertencia</h3>
+                <button class="modal-close" onclick="closeModal('warning')" aria-label="Cerrar">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p id="warning-text" style="margin-bottom: 20px;"></p>
+                <div class="form-group">
+                    <label class="form-label" for="warning-message">Mensaje al usuario</label>
+                    <textarea class="form-input" id="warning-message" rows="4" placeholder="Explica la razón de la advertencia..."></textarea>
+                </div>
+                <div id="warning-history" style="margin-top: 20px;"></div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-outline" onclick="closeModal('warning')">Cancelar</button>
+                <button class="btn" id="warning-btn" onclick="submitWarning()">
+                    <i class="fas fa-paper-plane" aria-hidden="true"></i> Enviar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Notificaciones -->
+    <div class="modal-overlay" id="modal-notifications" role="dialog" aria-modal="true" aria-labelledby="notif-title">
+        <div class="modal">
+            <div class="modal-header" style="background: linear-gradient(135deg, #3b82f6, #60a5fa);">
+                <h3 class="modal-title" id="notif-title"><i class="fas fa-bell" aria-hidden="true"></i> Notificaciones</h3>
+                <button class="modal-close" onclick="closeModal('notifications')" aria-label="Cerrar">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div style="display: flex; flex-direction: column; gap: 20px;">
+                    <div class="user-card" style="justify-content: space-between; margin: 0;">
+                        <div>
+                            <h4>Notificaciones por Email</h4>
+                            <p style="color: var(--gray); font-size: 0.9rem;">Recibir correo cuando haya nuevas publicaciones</p>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="notif-email" onchange="toggleNotification('email')">
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+                    <div class="user-card" style="justify-content: space-between; margin: 0;">
+                        <div>
+                            <h4>Respuestas a comentarios</h4>
+                            <p style="color: var(--gray); font-size: 0.9rem;">Notificar cuando respondan tus comentarios</p>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="notif-comments" onchange="toggleNotification('comments')">
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+                </div>
+                <div style="margin-top: 30px; padding: 20px; background: #eff6ff; border-radius: 15px;">
+                    <p style="margin: 0; color: var(--primary);"><i class="fas fa-info-circle" aria-hidden="true"></i> Las notificaciones se enviarán a: <strong id="notif-email-display">-</strong></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Términos -->
+    <div class="modal-overlay" id="modal-terms" role="dialog" aria-modal="true" aria-labelledby="terms-title">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title" id="terms-title"><i class="fas fa-file-contract" aria-hidden="true"></i> Términos y Condiciones</h3>
+                <button class="modal-close" onclick="closeModal('terms')" aria-label="Cerrar">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body" style="max-height: 60vh;">
+                <h4 style="margin-bottom: 10px; color: var(--primary);">1. Aceptación de los Términos</h4>
+                <p style="margin-bottom: 15px;">Al acceder a Selah Blog, aceptas estos términos y condiciones. Este es un espacio cristiano dedicado a la edificación mutua.</p>
+                
+                <h4 style="margin-bottom: 10px; color: var(--primary);">2. Conducta del Usuario</h4>
+                <p style="margin-bottom: 15px;">Los usuarios se comprometen a mantener un ambiente cristiano, respetuoso y edificante. No se tolerarán el acoso, spam o contenido inapropiado.</p>
+                
+                <h4 style="margin-bottom: 10px; color: var(--primary);">3. Contenido</h4>
+                <p style="margin-bottom: 15px;">Todo el contenido debe ser coherente con los valores cristianos. Nos reservamos el derecho de eliminar contenido que incumpla estas normas.</p>
+                
+                <h4 style="margin-bottom: 10px; color: var(--primary);">4. Privacidad</h4>
+                <p>Respetamos tu privacidad. Tus datos personales no serán compartidos con terceros sin tu consentimiento.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Privacidad -->
+    <div class="modal-overlay" id="modal-privacy" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title" id="privacy-title"><i class="fas fa-shield-alt" aria-hidden="true"></i> Política de Privacidad</h3>
+                <button class="modal-close" onclick="closeModal('privacy')" aria-label="Cerrar">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body" style="max-height: 60vh;">
+                <p style="margin-bottom: 15px;">En Selah Blog valoramos tu privacidad. Esta política explica cómo recopilamos, usamos y protegemos tu información personal.</p>
+                
+                <h4 style="margin-bottom: 10px; color: var(--primary);">Información Recopilada</h4>
+                <p style="margin-bottom: 15px;">Recopilamos tu nombre, correo electrónico y preferencias de notificación cuando te registras.</p>
+                
+                <h4 style="margin-bottom: 10px; color: var(--primary);">Uso de la Información</h4>
+                <p style="margin-bottom: 15px;">Utilizamos tu información para proporcionar nuestros servicios, enviar notificaciones (si las activas) y mejorar la plataforma.</p>
+                
+                <h4 style="margin-bottom: 10px; color: var(--primary);">Protección</h4>
+                <p>Implementamos medidas de seguridad para proteger tus datos. Sin embargo, ningún sistema es 100% seguro.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Contacto -->
+    <div class="modal-overlay" id="modal-contact" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title" id="contact-title"><i class="fas fa-envelope" aria-hidden="true"></i> Contacto</h3>
+                <button class="modal-close" onclick="closeModal('contact')" aria-label="Cerrar">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div style="text-align: center; padding: 20px;">
+                    <i class="fas fa-cross" style="font-size: 3rem; color: var(--primary); margin-bottom: 20px;" aria-hidden="true"></i>
+                    <h4 style="margin-bottom: 15px;">¿Necesitas ayuda?</h4>
+                    <p style="color: var(--gray); margin-bottom: 20px;">Estamos aquí para servirte. Contáctanos por cualquiera de estos medios:</p>
+                    
+                    <div style="background: #f8fafc; padding: 20px; border-radius: 15px; margin-bottom: 20px;">
+                        <p style="margin: 0 0 10px 0;"><i class="fas fa-envelope" style="color: var(--primary);" aria-hidden="true"></i> <strong>Email:</strong> selahcristianoblog@gmail.com</p>
+                        <p style="margin: 0;"><i class="fab fa-instagram" style="color: var(--danger);" aria-hidden="true"></i> <strong>Instagram:</strong> @selahblog1</p>
+                    </div>
+                    
+                    <p style="color: var(--gray); font-size: 0.9rem;">Horario de atención: Lunes a Viernes, 9:00 AM - 6:00 PM</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script>
+        // Configuración
+        const CONFIG = {
+            adminEmail: 'selahcristianoblog@gmail.com',
+            adminPassword: 'SelahblogHeber333',
+            adminName: 'Selah',
+            version: '1.0.0'
+        };
+
+        // Estado global
+        let currentUser = JSON.parse(localStorage.getItem('selah_user')) || null;
+        let users = JSON.parse(localStorage.getItem('selah_users')) || [];
+        let posts = JSON.parse(localStorage.getItem('selah_posts')) || [];
+        let reports = JSON.parse(localStorage.getItem('selah_reports')) || [];
+        let badges = JSON.parse(localStorage.getItem('selah_badges')) || [];
+        let chatMessages = JSON.parse(localStorage.getItem('selah_chat')) || [];
+        let currentMedia = { type: 'none', data: null, isFile: false };
+        let currentReportTarget = null;
+        let currentWarningUser = null;
+        let warningType = 'warning';
+
+        // Inicialización
+        document.addEventListener('DOMContentLoaded', () => {
+            initAdmin();
+            updateUI();
+            renderPosts();
+            loadHeroImage();
+            setupEventListeners();
+        });
+
+        function initAdmin() {
+            const adminExists = users.find(u => u.email === CONFIG.adminEmail);
+            if (!adminExists) {
+                users.push({
+                    id: Date.now(),
+                    name: CONFIG.adminName,
+                    email: CONFIG.adminEmail,
+                    password: CONFIG.adminPassword,
+                    isAdmin: true,
+                    isSuperAdmin: true,
+                    isModerator: false,
+                    warnings: [],
+                    banned: false,
+                    banReason: null,
+                    badges: [],
+                    notifications: { email: true, comments: true },
+                    createdAt: new Date().toISOString()
+                });
+                saveUsers();
+            }
+        }
+
+        function setupEventListeners() {
+            // Cerrar modales con Escape
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    document.querySelectorAll('.modal-overlay.active').forEach(modal => {
+                        modal.classList.remove('active');
+                    });
+                    document.body.style.overflow = '';
+                }
+            });
+
+            // Cerrar al hacer click fuera
+            document.querySelectorAll('.modal-overlay').forEach(overlay => {
+                overlay.addEventListener('click', (e) => {
+                    if (e.target === overlay) {
+                        overlay.classList.remove('active');
+                        document.body.style.overflow = '';
+                    }
+                });
+            });
+        }
+
+        // Navegación
+        function showSection(section) {
+            document.querySelectorAll('.content-section').forEach(s => {
+                s.classList.remove('active');
+                s.setAttribute('hidden', '');
+            });
+            document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+            
+            const targetSection = document.getElementById(`section-${section}`);
+            targetSection.classList.add('active');
+            targetSection.removeAttribute('hidden');
+            document.getElementById(`nav-${section}`).classList.add('active');
+
+            if (section === 'search') populateSearchFilters();
+            
+            // Scroll al inicio suavemente
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Modales
+        function openModal(modalId) {
+            const modal = document.getElementById(`modal-${modalId}`);
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+
+            // Actualizar contenido según el modal
+            switch(modalId) {
+                case 'admin':
+                    updateAdminStats();
+                    break;
+                case 'admin-users':
+                    renderUserManagement();
+                    break;
+                case 'admin-banned':
+                    renderBannedUsers();
+                    break;
+                case 'admin-reports':
+                    renderReports();
+                    break;
+                case 'admin-badges':
+                    renderBadges();
+                    break;
+                case 'admin-mods':
+                    renderModManagement();
+                    break;
+                case 'admin-chat':
+                    renderChat();
+                    setTimeout(() => document.getElementById('chat-input').focus(), 100);
+                    break;
+                case 'notifications':
+                    loadNotificationSettings();
+                    break;
+            }
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(`modal-${modalId}`);
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // Autenticación
+        function switchAuthTab(tab) {
+            const loginBtn = document.getElementById('tab-login-btn');
+            const registerBtn = document.getElementById('tab-register-btn');
+            const loginContent = document.getElementById('tab-login');
+            const registerContent = document.getElementById('tab-register');
+
+            if (tab === 'login') {
+                loginBtn.classList.add('active');
+                loginBtn.setAttribute('aria-selected', 'true');
+                registerBtn.classList.remove('active');
+                registerBtn.setAttribute('aria-selected', 'false');
+                loginContent.classList.add('active');
+                loginContent.removeAttribute('hidden');
+                registerContent.classList.remove('active');
+                registerContent.setAttribute('hidden', '');
+            } else {
+                registerBtn.classList.add('active');
+                registerBtn.setAttribute('aria-selected', 'true');
+                loginBtn.classList.remove('active');
+                loginBtn.setAttribute('aria-selected', 'false');
+                registerContent.classList.add('active');
+                registerContent.removeAttribute('hidden');
+                loginContent.classList.remove('active');
+                loginContent.setAttribute('hidden', '');
+            }
+        }
+
+        function handleLogin(e) {
+            e.preventDefault();
+            const email = document.getElementById('login-email').value.trim();
+            const password = document.getElementById('login-password').value;
+
+            const user = users.find(u => u.email === email && u.password === password);
+            
+            if (!user) {
+                showToast('Credenciales incorrectas', 'error');
+                return;
+            }
+
+            if (user.banned) {
+                showToast(`Cuenta suspendida: ${user.banReason || 'Incumplimiento de normas'}`, 'error');
+                return;
+            }
+
+            currentUser = { ...user };
+            delete currentUser.password;
+            saveCurrentUser();
+            closeModal('auth');
+            updateUI();
+            showToast(`¡Bienvenido, ${user.name}!`);
+        }
+
+        function handleRegister(e) {
+            e.preventDefault();
+            const name = document.getElementById('reg-name').value.trim();
+            const email = document.getElementById('reg-email').value.trim();
+            const password = document.getElementById('reg-password').value;
+            const confirm = document.getElementById('reg-confirm').value;
+
+            if (password !== confirm) {
+                showToast('Las contraseñas no coinciden', 'error');
+                return;
+            }
+
+            if (users.find(u => u.email === email)) {
+                showToast('Este email ya está registrado', 'error');
+                return;
+            }
+
+            const newUser = {
+                id: Date.now(),
+                name,
+                email,
+                password,
+                isAdmin: false,
+                isSuperAdmin: false,
+                isModerator: false,
+                warnings: [],
+                banned: false,
+                badges: [],
+                notifications: { email: true, comments: true },
+                createdAt: new Date().toISOString()
+            };
+
+            users.push(newUser);
+            saveUsers();
+
+            currentUser = { ...newUser };
+            delete currentUser.password;
+            saveCurrentUser();
+            closeModal('auth');
+            updateUI();
+            showToast('¡Cuenta creada exitosamente!');
+        }
+
+        function logout() {
+            currentUser = null;
+            localStorage.removeItem('selah_user');
+            updateUI();
+            showToast('Sesión cerrada');
+            showSection('home');
+        }
+
+        // UI Updates
+        function updateUI() {
+            const navAuth = document.getElementById('nav-auth');
+            const navLogout = document.getElementById('nav-logout');
+            const navNotifications = document.getElementById('nav-notifications');
+            const navAdmin = document.getElementById('nav-admin');
+            const userWidget = document.getElementById('user-widget');
+            const hero = document.getElementById('hero-section');
+
+            if (currentUser) {
+                navAuth.style.display = 'none';
+                navLogout.style.display = 'flex';
+                navNotifications.style.display = 'flex';
+                userWidget.style.display = 'flex';
+                document.getElementById('user-avatar').textContent = currentUser.name.charAt(0).toUpperCase();
+
+                if (currentUser.isAdmin) {
+                    navAdmin.style.display = 'flex';
+                    hero.classList.add('admin-mode');
+                } else {
+                    navAdmin.style.display = 'none';
+                    hero.classList.remove('admin-mode');
+                }
+            } else {
+                navAuth.style.display = 'flex';
+                navLogout.style.display = 'none';
+                navNotifications.style.display = 'none';
+                navAdmin.style.display = 'none';
+                userWidget.style.display = 'none';
+                hero.classList.remove('admin-mode');
+            }
+        }
+
+        function openAdminPanel() {
+            if (!currentUser || !currentUser.isAdmin) {
+                showToast('Acceso denegado', 'error');
+                return;
+            }
+            openModal('admin');
+        }
+
+        // Posts
+        function renderPosts() {
+            const container = document.getElementById('posts-container');
+            
+            if (posts.length === 0) {
+                container.innerHTML = `
+                    <div class="empty-state">
+                        <i class="fas fa-feather-alt" aria-hidden="true"></i>
+                        <h3>No hay publicaciones aún</h3>
+                        <p>Vuelve pronto para leer contenido edificante</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = posts.map(post => createPostHTML(post)).join('');
+        }
+
+        function createPostHTML(post) {
+            const userReactions = JSON.parse(localStorage.getItem(`reactions_${post.id}`) || '{}');
+            const userReaction = currentUser ? userReactions[currentUser.id] : null;
+
+            let mediaHTML = '';
+            if (post.media && post.media.type !== 'none') {
+                switch(post.media.type) {
+                    case 'image':
+                        mediaHTML = `<div class="post-media"><img src="${post.media.data}" alt="" loading="lazy"></div>`;
+                        break;
+                    case 'video':
+                        if (post.media.isFile) {
+                            mediaHTML = `<div class="post-media"><video controls src="${post.media.data}"></video></div>`;
+                        } else {
+                            mediaHTML = `<div class="post-media"><iframe src="${post.media.data}" allowfullscreen loading="lazy"></iframe></div>`;
+                        }
+                        break;
+                    case 'audio':
+                        mediaHTML = `<div class="post-media"><audio controls src="${post.media.data}"></audio></div>`;
+                        break;
+                    case 'link':
+                        mediaHTML = `<div class="post-media" style="background: #f0f9ff; padding: 20px; border-left: 4px solid var(--primary);"><i class="fas fa-external-link-alt" aria-hidden="true"></i> <a href="${post.media.data}" target="_blank" rel="noopener noreferrer" style="color: var(--primary); font-weight: 600; word-break: break-all;">${post.media.data}</a></div>`;
+                        break;
+                }
+            }
+
+            return `
+                <article class="post" id="post-${post.id}">
+                    <header class="post-header">
+                        <h2 class="post-title">${escapeHtml(post.title)}</h2>
+                        <div class="post-meta">
+                            <span><i class="fas fa-user" aria-hidden="true"></i> ${escapeHtml(post.author)}</span>
+                            <span class="author-badge">AUTOR</span>
+                            <span><i class="fas fa-calendar" aria-hidden="true"></i> ${new Date(post.date).toLocaleDateString()}</span>
+                        </div>
+                    </header>
+                    <div class="post-content">${escapeHtml(post.content).replace(/\n/g, '<br>')}</div>
+                    ${mediaHTML}
+                    
+                    <div class="share-bar" role="group" aria-label="Compartir en redes sociales">
+                        <button class="share-btn share-wa" onclick="sharePost('whatsapp', ${post.id})" aria-label="Compartir en WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></button>
+                        <button class="share-btn share-fb" onclick="sharePost('facebook', ${post.id})" aria-label="Compartir en Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></button>
+                        <button class="share-btn share-ig" onclick="sharePost('instagram', ${post.id})" aria-label="Compartir en Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></button>
+                        <button class="share-btn share-tw" onclick="sharePost('twitter', ${post.id})" aria-label="Compartir en Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></button>
+                        <button class="share-btn share-copy" onclick="sharePost('copy', ${post.id})" aria-label="Copiar enlace"><i class="fas fa-link" aria-hidden="true"></i></button>
+                    </div>
+
+                    <div class="post-actions">
+                        <div class="reactions">
+                            <button class="reaction-btn ${userReaction === 'like' ? 'active' : ''}" onclick="addReaction(${post.id}, 'like')" ${!currentUser ? 'disabled' : ''} aria-label="Me gusta">
+                                <i class="fas fa-thumbs-up" aria-hidden="true"></i> ${post.reactions.like || 0}
+                            </button>
+                            <button class="reaction-btn ${userReaction === 'love' ? 'active' : ''}" onclick="addReaction(${post.id}, 'love')" ${!currentUser ? 'disabled' : ''} aria-label="Amor">
+                                <i class="fas fa-heart" aria-hidden="true"></i> ${post.reactions.love || 0}
+                            </button>
+                            <button class="reaction-btn ${userReaction === 'praise' ? 'active' : ''}" onclick="addReaction(${post.id}, 'praise')" ${!currentUser ? 'disabled' : ''} aria-label="Alabanza">
+                                <i class="fas fa-hands-praying" aria-hidden="true"></i> ${post.reactions.praise || 0}
+                            </button>
+                        </div>
+                        ${currentUser ? `
+                            <button class="btn btn-sm btn-outline" onclick="openReportModal(${post.id}, 'post')">
+                                <i class="fas fa-flag" aria-hidden="true"></i> Reportar
+                            </button>
+                        ` : ''}
+                    </div>
+
+                    <section class="comments-section" aria-label="Comentarios">
+                        <h3 style="margin-bottom: 20px; color: var(--primary);"><i class="fas fa-comments" aria-hidden="true"></i> Comentarios (${post.comments.length})</h3>
+                        
+                        ${currentUser ? `
+                            <form onsubmit="addComment(event, ${post.id})" style="margin-bottom: 25px;">
+                                <div style="display: flex; gap: 10px;">
+                                    <input type="text" class="form-input" id="comment-${post.id}" placeholder="Escribe un comentario edificante..." required aria-label="Nuevo comentario">
+                                    <button type="submit" class="btn" aria-label="Enviar comentario"><i class="fas fa-paper-plane" aria-hidden="true"></i></button>
+                                </div>
+                            </form>
+                        ` : '<p style="text-align: center; color: var(--gray); padding: 20px;"><i class="fas fa-lock" aria-hidden="true"></i> Inicia sesión para comentar</p>'}
+
+                        <div id="comments-list-${post.id}" role="list" aria-label="Lista de comentarios">
+                            ${post.comments.map(comment => createCommentHTML(comment, post.id)).join('')}
+                        </div>
+                    </section>
+                </article>
+            `;
+        }
+
+        function createCommentHTML(comment, postId) {
+            const badgesHtml = comment.authorBadges ? comment.authorBadges.map(b => `<span class="comment-badge" title="${b.name}">${b.emoji}</span>`).join('') : '';
+            
+            return `
+                <div class="comment" role="listitem">
+                    <div class="comment-header">
+                        <div class="comment-author">
+                            <div class="user-avatar-small" style="width: 35px; height: 35px; font-size: 0.9rem;">${comment.authorName.charAt(0)}</div>
+                            ${escapeHtml(comment.authorName)}
+                            ${comment.isAdmin ? '<i class="fas fa-check-circle" style="color: var(--secondary);" title="Administrador" aria-label="Administrador"></i>' : ''}
+                            ${comment.isModerator ? '<i class="fas fa-shield-alt" style="color: var(--accent);" title="Moderador" aria-label="Moderador"></i>' : ''}
+                            <span class="comment-badges">${badgesHtml}</span>
+                        </div>
+                        <span class="comment-date">${new Date(comment.date).toLocaleString()}</span>
+                    </div>
+                    <p class="comment-text">${escapeHtml(comment.text)}</p>
+                    <div class="comment-actions">
+                        ${currentUser && (currentUser.id === comment.authorId || currentUser.isAdmin || currentUser.isModerator) ? `
+                            <button class="btn btn-sm btn-danger" onclick="deleteComment(${postId}, ${comment.id})" aria-label="Eliminar comentario"><i class="fas fa-trash" aria-hidden="true"></i></button>
+                        ` : ''}
+                        ${currentUser && currentUser.id !== comment.authorId ? `
+                            <button class="btn btn-sm btn-warning" onclick="openReportModal(${comment.id}, 'comment', '${escapeHtml(comment.text).replace(/'/g, "\\'")}')" aria-label="Reportar comentario"><i class="fas fa-flag" aria-hidden="true"></i></button>
+                        ` : ''}
+                    </div>
+                </div>
+            `;
+        }
+
+        // Crear Post
+        function selectMedia(type) {
+            currentMedia = { type, data: null, isFile: false };
+            
+            document.querySelectorAll('.media-tab').forEach(t => t.classList.remove('active'));
+            document.querySelectorAll('.media-input').forEach(i => {
+                i.classList.remove('active');
+                i.style.display = 'none';
+            });
+            
+            event.target.classList.add('active');
+            const container = document.getElementById(`media-${type}`);
+            if (container) {
+                container.style.display = 'block';
+                setTimeout(() => container.classList.add('active'), 10);
+            }
+        }
+
+        function previewMedia(type) {
+            // Implementación de previsualización de media
+        }
+
+        function createPost(e) {
+            e.preventDefault();
+            
+            if (!currentUser || !currentUser.isAdmin) {
+                showToast('No tienes permisos para publicar', 'error');
+                return;
+            }
+
+            const title = document.getElementById('post-title').value.trim();
+            const content = document.getElementById('post-content').value.trim();
+
+            if (!title || !content) {
+                showToast('Completa todos los campos', 'error');
+                return;
+            }
+
+            // Procesar media según el tipo seleccionado
+            // ... (implementación de procesamiento de archivos)
+
+            const newPost = {
+                id: Date.now(),
+                title,
+                content,
+                media: currentMedia,
+                author: currentUser.name,
+                authorId: currentUser.id,
+                date: new Date().toISOString(),
+                reactions: { like: 0, love: 0, praise: 0 },
+                comments: []
+            };
+
+            posts.unshift(newPost);
+            savePosts();
+            
+            // Limpiar formulario
+            document.getElementById('post-title').value = '';
+            document.getElementById('post-content').value = '';
+            currentMedia = { type: 'none', data: null, isFile: false };
+            
+            renderPosts();
+            closeModal('admin');
+            showToast('¡Publicación creada!');
+        }
+
+        // Reacciones
+        function addReaction(postId, type) {
+            if (!currentUser) return;
+
+            const post = posts.find(p => p.id === postId);
+            if (!post) return;
+
+            const storageKey = `reactions_${postId}`;
+            const userReactions = JSON.parse(localStorage.getItem(storageKey) || '{}');
+            const currentReaction = userReactions[currentUser.id];
+
+            if (currentReaction === type) {
+                post.reactions[type]--;
+                delete userReactions[currentUser.id];
+            } else {
+                if (currentReaction) post.reactions[currentReaction]--;
+                post.reactions[type] = (post.reactions[type] || 0) + 1;
+                userReactions[currentUser.id] = type;
+            }
+
+            localStorage.setItem(storageKey, JSON.stringify(userReactions));
+            savePosts();
+            renderPosts();
+        }
+
+        // Comentarios
+        function addComment(e, postId) {
+            e.preventDefault();
+            if (!currentUser) return;
+
+            const input = document.getElementById(`comment-${postId}`);
+            const text = input.value.trim();
+            if (!text) return;
+
+            const post = posts.find(p => p.id === postId);
+            if (!post) return;
+
+            const userData = users.find(u => u.id === currentUser.id);
+
+            post.comments.push({
+                id: Date.now(),
+                authorId: currentUser.id,
+                authorName: currentUser.name,
+                isAdmin: currentUser.isAdmin,
+                isModerator: currentUser.isModerator,
+                authorBadges: userData?.badges || [],
+                text,
+                date: new Date().toISOString()
+            });
+
+            savePosts();
+            renderPosts();
+        }
+
+        function deleteComment(postId, commentId) {
+            const post = posts.find(p => p.id === postId);
+            if (!post) return;
+
+            post.comments = post.comments.filter(c => c.id !== commentId);
+            savePosts();
+            renderPosts();
+            showToast('Comentario eliminado');
+        }
+
+        // Compartir
+        function sharePost(platform, postId) {
+            const post = posts.find(p => p.id === postId);
+            if (!post) return;
+
+            const url = encodeURIComponent(window.location.href);
+            const text = encodeURIComponent(`${post.title} - Selah Blog`);
+
+            switch(platform) {
+                case 'whatsapp':
+                    window.open(`https://wa.me/?text=${text}%20${url}`, '_blank');
+                    break;
+                case 'facebook':
+                    window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, '_blank');
+                    break;
+                case 'twitter':
+                    window.open(`https://twitter.com/intent/tweet?text=${text}&url=${url}`, '_blank');
+                    break;
+                case 'instagram':
+                    showToast('Copia el enlace para compartir en Instagram', 'warning');
+                    navigator.clipboard.writeText(window.location.href);
+                    break;
+                case 'copy':
+                    navigator.clipboard.writeText(window.location.href);
+                    showToast('Enlace copiado al portapapeles');
+                    break;
+            }
+        }
+
+        // Admin Functions
+        function updateAdminStats() {
+            document.getElementById('stat-users').textContent = users.length;
+            document.getElementById('stat-posts').textContent = posts.length;
+            
+            const pendingReports = reports.filter(r => r.status === 'pending').length;
+            document.getElementById('stat-reports').textContent = pendingReports;
+            
+            const bannedCount = users.filter(u => u.banned).length;
+            document.getElementById('stat-banned').textContent = bannedCount;
+
+            const badge = document.getElementById('admin-badge');
+            badge.textContent = pendingReports;
+            badge.style.display = pendingReports > 0 ? 'inline' : 'none';
+        }
+
+        function renderUserManagement() {
+            const search = document.getElementById('user-search')?.value.toLowerCase() || '';
+            const list = document.getElementById('users-management-list');
+            
+            const filtered = users.filter(u => 
+                !u.isSuperAdmin && 
+                u.id !== currentUser?.id &&
+                (u.name.toLowerCase().includes(search) || u.email.toLowerCase().includes(search))
+            );
+
+            if (filtered.length === 0) {
+                list.innerHTML = '<div class="empty-state"><i class="fas fa-users" aria-hidden="true"></i><p>No se encontraron usuarios</p></div>';
+                return;
+            }
+
+            list.innerHTML = filtered.map(user => `
+                <div class="user-card ${user.banned ? 'banned' : ''} ${user.warnings?.length > 0 ? 'warning' : ''}" role="listitem">
+                    <div class="user-info">
+                        <div class="user-avatar">${user.name.charAt(0)}</div>
+                        <div class="user-details">
+                            <h4>
+                                ${escapeHtml(user.name)}
+                                ${user.isModerator ? '<span class="tag tag-success">MOD</span>' : ''}
+                                ${user.warnings?.length > 0 ? `<span class="tag tag-warning">${user.warnings.length} avisos</span>` : ''}
+                                ${user.banned ? '<span class="tag tag-danger">BANEADO</span>' : ''}
+                            </h4>
+                            <p>${escapeHtml(user.email)}</p>
+                            ${user.badges?.length > 0 ? `<div class="user-badges">${user.badges.map(b => b.emoji).join(' ')}</div>` : ''}
+                        </div>
+                    </div>
+                    <div class="user-actions">
+                        ${!user.banned ? `
+                            <button class="btn btn-sm btn-warning" onclick="openWarningModal(${user.id}, 'warning')" aria-label="Advertir usuario"><i class="fas fa-exclamation-triangle" aria-hidden="true"></i></button>
+                            <button class="btn btn-sm btn-danger" onclick="openWarningModal(${user.id}, 'ban')" aria-label="Banear usuario"><i class="fas fa-ban" aria-hidden="true"></i></button>
+                        ` : `
+                            <button class="btn btn-sm btn-success" onclick="unbanUser(${user.id})" aria-label="Desbanear usuario"><i class="fas fa-check" aria-hidden="true"></i></button>
+                        `}
+                        <button class="btn btn-sm btn-outline" onclick="viewUserHistory(${user.id})" aria-label="Ver historial"><i class="fas fa-history" aria-hidden="true"></i></button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderBannedUsers() {
+            const list = document.getElementById('banned-users-list');
+            const banned = users.filter(u => u.banned);
+
+            if (banned.length === 0) {
+                list.innerHTML = '<div class="empty-state"><i class="fas fa-check-circle" style="color: var(--accent);" aria-hidden="true"></i><p>No hay usuarios baneados</p></div>';
+                return;
+            }
+
+            list.innerHTML = banned.map(user => `
+                <div class="user-card banned" role="listitem">
+                    <div class="user-info">
+                        <div class="user-avatar" style="background: var(--danger);">${user.name.charAt(0)}</div>
+                        <div class="user-details">
+                            <h4>${escapeHtml(user.name)} <span class="tag tag-danger">BANEADO</span></h4>
+                            <p>${escapeHtml(user.email)}</p>
+                            <p style="font-size: 0.85rem; color: var(--danger); margin-top: 5px;"><i class="fas fa-ban" aria-hidden="true"></i> ${user.banReason}</p>
+                        </div>
+                    </div>
+                    <div class="user-actions">
+                        <button class="btn btn-success" onclick="unbanUser(${user.id})"><i class="fas fa-undo" aria-hidden="true"></i> Restaurar Cuenta</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderReports() {
+            const list = document.getElementById('reports-list');
+            const pending = reports.filter(r => r.status === 'pending');
+
+            if (pending.length === 0) {
+                list.innerHTML = '<div class="empty-state"><i class="fas fa-inbox" style="color: var(--accent);" aria-hidden="true"></i><p>No hay reportes pendientes</p></div>';
+                return;
+            }
+
+            list.innerHTML = pending.map(report => `
+                <div class="report-card" role="listitem">
+                    <div class="report-header">
+                        <div>
+                            <span class="report-type">${report.targetType === 'comment' ? 'COMENTARIO' : 'POST'}</span>
+                            <span style="color: var(--gray); margin-left: 10px;">por ${escapeHtml(report.reportedByName)}</span>
+                        </div>
+                        <span style="color: var(--gray); font-size: 0.9rem;">${new Date(report.date).toLocaleString()}</span>
+                    </div>
+                    <p><strong>Razón:</strong> ${report.reason}</p>
+                    ${report.details ? `<p><strong>Detalles:</strong> ${escapeHtml(report.details)}</p>` : ''}
+                    ${report.targetContent ? `<div class="report-content">"${escapeHtml(report.targetContent)}"</div>` : ''}
+                    <div style="display: flex; gap: 10px; margin-top: 15px;">
+                        ${report.targetType === 'comment' ? `
+                            <button class="btn btn-sm btn-danger" onclick="deleteReportedComment(${report.targetId}, ${report.id})"><i class="fas fa-trash" aria-hidden="true"></i> Eliminar</button>
+                        ` : ''}
+                        <button class="btn btn-sm btn-warning" onclick="openWarningFromReport(${report.targetId}, ${report.id})"><i class="fas fa-exclamation-triangle" aria-hidden="true"></i> Advertir</button>
+                        <button class="btn btn-sm btn-success" onclick="resolveReport(${report.id})"><i class="fas fa-check" aria-hidden="true"></i> Resolver</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Warning/Ban System
+        function openWarningModal(userId, type) {
+            currentWarningUser = userId;
+            warningType = type;
+            const user = users.find(u => u.id === userId);
+            
+            const header = document.getElementById('warning-header');
+            const title = document.getElementById('warning-title');
+            const text = document.getElementById('warning-text');
+            const btn = document.getElementById('warning-btn');
+
+            if (type === 'ban') {
+                header.style.background = 'linear-gradient(135deg, var(--danger), #f87171)';
+                title.innerHTML = '<i class="fas fa-ban" aria-hidden="true"></i> Banear Usuario';
+                text.innerHTML = `Vas a banear a <strong>${escapeHtml(user.name)}</strong>.<br>Este usuario tiene ${user.warnings?.length || 0} advertencias previas.`;
+                btn.className = 'btn btn-danger';
+                btn.innerHTML = '<i class="fas fa-ban" aria-hidden="true"></i> Confirmar Baneo';
+            } else {
+                const warningNum = (user.warnings?.length || 0) + 1;
+                header.style.background = 'linear-gradient(135deg, var(--warning), #fbbf24)';
+                title.innerHTML = `<i class="fas fa-exclamation-triangle" aria-hidden="true"></i> Advertencia ${warningNum}/3`;
+                text.innerHTML = `Advertencia ${warningNum} de 3 para <strong>${escapeHtml(user.name)}</strong>.<br>Al tercer aviso será baneado automáticamente.`;
+                btn.className = 'btn btn-warning';
+                btn.innerHTML = '<i class="fas fa-paper-plane" aria-hidden="true"></i> Enviar Advertencia';
+            }
+
+            // Historial
+            const historyDiv = document.getElementById('warning-history');
+            if (user.warnings?.length > 0) {
+                historyDiv.innerHTML = '<h4 style="margin-bottom: 10px;">Historial:</h4>' + 
+                    user.warnings.map((w, i) => `
+                        <div style="padding: 10px; background: #f8fafc; border-radius: 8px; margin-bottom: 8px; font-size: 0.9rem;">
+                            <strong>${i + 1}.</strong> ${new Date(w.date).toLocaleDateString()} - ${escapeHtml(w.message)}
+                        </div>
+                    `).join('');
+            } else {
+                historyDiv.innerHTML = '';
+            }
+
+            document.getElementById('warning-message').value = '';
+            openModal('warning');
+        }
+
+        function submitWarning() {
+            const message = document.getElementById('warning-message').value.trim();
+            if (!message) {
+                showToast('Escribe un mensaje', 'error');
+                return;
+            }
+
+            const user = users.find(u => u.id === currentWarningUser);
+            if (!user) return;
+
+            if (warningType === 'ban') {
+                user.banned = true;
+                user.banReason = message;
+                showToast(`${user.name} ha sido baneado`, 'success');
+            } else {
+                if (!user.warnings) user.warnings = [];
+                user.warnings.push({ date: new Date().toISOString(), message, by: currentUser.name });
+                
+                if (user.warnings.length >= 3) {
+                    user.banned = true;
+                    user.banReason = `Baneo automático tras 3 advertencias. Última: ${message}`;
+                    showToast(`${user.name} baneado automáticamente`, 'warning');
+                } else {
+                    showToast(`Advertencia ${user.warnings.length}/3 enviada`, 'success');
+                }
+            }
+
+            saveUsers();
+            closeModal('warning');
+            renderUserManagement();
+            updateAdminStats();
+        }
+
+        function unbanUser(userId) {
+            const user = users.find(u => u.id === userId);
+            if (!user) return;
+
+            user.banned = false;
+            user.banReason = null;
+            user.warnings = [];
+            saveUsers();
+            
+            showToast(`${user.name} ha sido desbaneado`);
+            renderBannedUsers();
+            renderUserManagement();
+            updateAdminStats();
+        }
+
+        // Report System
+        function openReportModal(targetId, type, content = '') {
+            if (!currentUser) {
+                showToast('Debes iniciar sesión', 'error');
+                return;
+            }
+            currentReportTarget = { id: targetId, type, content };
+            document.querySelectorAll('input[name="report-reason"]').forEach(r => r.checked = false);
+            document.getElementById('report-details').value = '';
+            openModal('report');
+        }
+
+        function submitReport() {
+            const reason = document.querySelector('input[name="report-reason"]:checked')?.value;
+            if (!reason) {
+                showToast('Selecciona una razón', 'error');
+                return;
+            }
+
+            reports.push({
+                id: Date.now(),
+                ...currentReportTarget,
+                reason,
+                details: document.getElementById('report-details').value,
+                reportedBy: currentUser.id,
+                reportedByName: currentUser.name,
+                date: new Date().toISOString(),
+                status: 'pending'
+            });
+
+            saveReports();
+            showToast('Reporte enviado. Gracias.');
+            closeModal('report');
+            updateAdminStats();
+        }
+
+        function resolveReport(reportId) {
+            const report = reports.find(r => r.id === reportId);
+            if (report) {
+                report.status = 'resolved';
+                saveReports();
+                renderReports();
+                updateAdminStats();
+            }
+        }
+
+        // Badge System
+        function renderBadges() {
+            const grid = document.getElementById('badges-grid');
+            const select = document.getElementById('assign-badge-select');
+            const userSelect = document.getElementById('assign-user-select');
+
+            grid.innerHTML = badges.map(b => `
+                <div class="badge-item" role="listitem">
+                    <div class="badge-icon">${b.emoji}</div>
+                    <div class="badge-name">${escapeHtml(b.name)}</div>
+                    <div class="badge-desc">${escapeHtml(b.description)}</div>
+                    <button class="btn btn-sm btn-danger" onclick="deleteBadge(${b.id})" style="margin-top: 10px;" aria-label="Eliminar insignia">
+                        <i class="fas fa-trash" aria-hidden="true"></i>
+                    </button>
+                </div>
+            `).join('');
+
+            select.innerHTML = '<option value="">Seleccionar insignia...</option>' + 
+                badges.map(b => `<option value="${b.id}">${b.emoji} ${escapeHtml(b.name)}</option>`).join('');
+
+            userSelect.innerHTML = '<option value="">Seleccionar usuario...</option>' + 
+                users.filter(u => !u.isSuperAdmin).map(u => `<option value="${u.id}">${escapeHtml(u.name)}</option>`).join('');
+        }
+
+        function createBadge() {
+            const emoji = document.getElementById('badge-emoji').value.trim();
+            const name = document.getElementById('badge-name').value.trim();
+            const desc = document.getElementById('badge-desc').value.trim();
+
+            if (!emoji || !name) {
+                showToast('Completa los campos requeridos', 'error');
+                return;
+            }
+
+            badges.push({ id: Date.now(), emoji, name, description: desc });
+            saveBadges();
+            renderBadges();
+            showToast('Insignia creada');
+
+            document.getElementById('badge-emoji').value = '';
+            document.getElementById('badge-name').value = '';
+            document.getElementById('badge-desc').value = '';
+        }
+
+        function assignBadge() {
+            const badgeId = parseInt(document.getElementById('assign-badge-select').value);
+            const userId = parseInt(document.getElementById('assign-user-select').value);
+
+            if (!badgeId || !userId) {
+                showToast('Selecciona insignia y usuario', 'error');
+                return;
+            }
+
+            const badge = badges.find(b => b.id === badgeId);
+            const user = users.find(u => u.id === userId);
+
+            if (!user.badges) user.badges = [];
+            if (user.badges.find(b => b.id === badgeId)) {
+                showToast('El usuario ya tiene esta insignia', 'error');
+                return;
+            }
+
+            user.badges.push(badge);
+            saveUsers();
+            showToast(`Insignia asignada a ${user.name}`);
+            renderUserManagement();
+        }
+
+        // Mod System
+        function renderModManagement() {
+            const search = document.getElementById('mod-search')?.value.toLowerCase() || '';
+            const candidatesList = document.getElementById('mod-candidates-list');
+            const modsList = document.getElementById('current-mods-list');
+
+            // Candidatos (no mods, no admin, no baneados)
+            const candidates = users.filter(u => 
+                !u.isSuperAdmin && 
+                !u.isModerator && 
+                !u.banned &&
+                u.id !== currentUser?.id &&
+                (u.name.toLowerCase().includes(search) || u.email.toLowerCase().includes(search))
+            );
+
+            if (candidates.length === 0) {
+                candidatesList.innerHTML = '<div class="empty-state"><i class="fas fa-users" aria-hidden="true"></i><p>No hay candidatos disponibles</p></div>';
+            } else {
+                candidatesList.innerHTML = candidates.map(user => `
+                    <div class="user-card" role="listitem">
+                        <div class="user-info">
+                            <div class="user-avatar">${user.name.charAt(0)}</div>
+                            <div class="user-details">
+                                <h4>${escapeHtml(user.name)}</h4>
+                                <p>${escapeHtml(user.email)}</p>
+                            </div>
+                        </div>
+                        <div class="user-actions">
+                            <button class="btn btn-success" onclick="makeModerator(${user.id})">
+                                <i class="fas fa-user-shield" aria-hidden="true"></i> Hacer Moderador
+                            </button>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            // Moderadores actuales
+            const currentMods = users.filter(u => u.isModerator && !u.isSuperAdmin);
+            if (currentMods.length === 0) {
+                modsList.innerHTML = '<div class="empty-state"><i class="fas fa-user-shield" aria-hidden="true"></i><p>No hay moderadores asignados</p></div>';
+            } else {
+                modsList.innerHTML = currentMods.map(user => `
+                    <div class="user-card" style="border-left: 4px solid var(--accent);" role="listitem">
+                        <div class="user-info">
+                            <div class="user-avatar" style="background: var(--accent);">${user.name.charAt(0)}</div>
+                            <div class="user-details">
+                                <h4>${escapeHtml(user.name)} <span class="tag tag-success">MODERADOR</span></h4>
+                                <p>${escapeHtml(user.email)}</p>
+                            </div>
+                        </div>
+                        <div class="user-actions">
+                            <button class="btn btn-danger" onclick="removeModerator(${user.id})">
+                                <i class="fas fa-user-times" aria-hidden="true"></i> Quitar Moderador
+                            </button>
+                        </div>
+                    </div>
+                `).join('');
+            }
+        }
+
+        function makeModerator(userId) {
+            const user = users.find(u => u.id === userId);
+            if (!user) return;
+
+            user.isModerator = true;
+            saveUsers();
+            showToast(`${user.name} es ahora moderador`);
+            renderModManagement();
+        }
+
+        function removeModerator(userId) {
+            const user = users.find(u => u.id === userId);
+            if (!user) return;
+
+            user.isModerator = false;
+            saveUsers();
+            showToast(`${user.name} ya no es moderador`);
+            renderModManagement();
+        }
+
+        // Chat System
+        function renderChat() {
+            const container = document.getElementById('chat-messages');
+            container.innerHTML = chatMessages.map(msg => `
+                <div class="chat-message ${msg.userId === currentUser.id ? 'own' : 'other'}">
+                    <div class="meta">${escapeHtml(msg.userName)} • ${new Date(msg.date).toLocaleTimeString()}</div>
+                    <div>${escapeHtml(msg.text)}</div>
+                </div>
+            `).join('');
+            container.scrollTop = container.scrollHeight;
+        }
+
+        function sendChatMessage() {
+            const input = document.getElementById('chat-input');
+            const text = input.value.trim();
+            if (!text) return;
+
+            chatMessages.push({
+                id: Date.now(),
+                userId: currentUser.id,
+                userName: currentUser.name,
+                text,
+                date: new Date().toISOString()
+            });
+
+            saveChat();
+            input.value = '';
+            renderChat();
+        }
+
+        // Notificaciones
+        function loadNotificationSettings() {
+            if (!currentUser) return;
+            const user = users.find(u => u.id === currentUser.id);
+            if (user?.notifications) {
+                document.getElementById('notif-email').checked = user.notifications.email;
+                document.getElementById('notif-comments').checked = user.notifications.comments;
+            }
+            document.getElementById('notif-email-display').textContent = user?.email || '-';
+        }
+
+        function toggleNotification(type) {
+            if (!currentUser) return;
+            const user = users.find(u => u.id === currentUser.id);
+            if (user) {
+                if (!user.notifications) user.notifications = {};
+                user.notifications[type] = document.getElementById(`notif-${type}`).checked;
+                saveUsers();
+                showToast('Preferencias guardadas');
+            }
+        }
+
+        // Búsqueda
+        function populateSearchFilters() {
+            const authorSelect = document.getElementById('search-filter-author');
+            const authors = [...new Set(posts.map(p => p.author))];
+            authorSelect.innerHTML = '<option value="all">Todos los autores</option>' + 
+                authors.map(a => `<option value="${escapeHtml(a)}">${escapeHtml(a)}</option>`).join('');
+        }
+
+        function performSearch() {
+            const term = document.getElementById('search-input').value.toLowerCase();
+            const dateFilter = document.getElementById('search-filter-date').value;
+            const authorFilter = document.getElementById('search-filter-author').value;
+            const typeFilter = document.getElementById('search-filter-type').value;
+
+            let filtered = posts.filter(post => {
+                const matchesTerm = post.title.toLowerCase().includes(term) || 
+                                   post.content.toLowerCase().includes(term);
+                
+                let matchesDate = true;
+                const postDate = new Date(post.date);
+                const now = new Date();
+                if (dateFilter === 'today') matchesDate = postDate.toDateString() === now.toDateString();
+                else if (dateFilter === 'week') matchesDate = postDate > new Date(now - 7 * 24 * 60 * 60 * 1000);
+                else if (dateFilter === 'month') matchesDate = postDate.getMonth() === now.getMonth();
+                else if (dateFilter === 'year') matchesDate = postDate.getFullYear() === now.getFullYear();
+
+                const matchesAuthor = authorFilter === 'all' || post.author === authorFilter;
+                
+                let matchesType = true;
+                if (typeFilter !== 'all') {
+                    if (typeFilter === 'text') matchesType = !post.media || post.media.type === 'none';
+                    else matchesType = post.media?.type === typeFilter;
+                }
+
+                return matchesTerm && matchesDate && matchesAuthor && matchesType;
+            });
+
+            const container = document.getElementById('search-results');
+            if (filtered.length === 0) {
+                container.innerHTML = '<div class="empty-state"><i class="fas fa-search" aria-hidden="true"></i><p>No se encontraron resultados</p></div>';
+                return;
+            }
+
+            container.innerHTML = filtered.map(post => `
+                <div class="post" style="margin-bottom: 20px;">
+                    <h3>${escapeHtml(post.title)}</h3>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 10px;">
+                        Por ${escapeHtml(post.author)} • ${new Date(post.date).toLocaleDateString()}
+                    </p>
+                    <p>${escapeHtml(post.content.substring(0, 150))}...</p>
+                    <button class="btn btn-sm" onclick="showSection('home'); location.href='#post-${post.id}'" style="margin-top: 10px;">
+                        Ver entrada
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        // Hero Image
+        function changeHeroImage() {
+            document.getElementById('hero-input').click();
+        }
+
+        function handleHeroChange(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = (event) => {
+                document.getElementById('hero-image').src = event.target.result;
+                localStorage.setItem('selah_hero', event.target.result);
+                showToast('Imagen de portada actualizada');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function loadHeroImage() {
+            const saved = localStorage.getItem('selah_hero');
+            if (saved) document.getElementById('hero-image').src = saved;
+        }
+
+        // Utilidades
+        function escapeHtml(text) {
+            if (!text) return '';
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        function showToast(message, type = 'success') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            toast.className = `toast ${type}`;
+            toast.innerHTML = `<i class="fas fa-${type === 'success' ? 'check-circle' : type === 'error' ? 'times-circle' : 'exclamation-circle'}" aria-hidden="true"></i> ${escapeHtml(message)}`;
+            container.appendChild(toast);
+            setTimeout(() => toast.remove(), 3000);
+        }
+
+        // Storage
+        function saveUsers() {
+            localStorage.setItem('selah_users', JSON.stringify(users));
+        }
+
+        function saveCurrentUser() {
+            localStorage.setItem('selah_user', JSON.stringify(currentUser));
+        }
+
+        function savePosts() {
+            localStorage.setItem('selah_posts', JSON.stringify(posts));
+        }
+
+        function saveReports() {
+            localStorage.setItem('selah_reports', JSON.stringify(reports));
+        }
+
+        function saveBadges() {
+            localStorage.setItem('selah_badges', JSON.stringify(badges));
+        }
+
+        function saveChat() {
+            localStorage.setItem('selah_chat', JSON.stringify(chatMessages));
+        }
+    </script>
+</body>
+</html>
